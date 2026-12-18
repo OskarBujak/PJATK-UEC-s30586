@@ -1,0 +1,8 @@
+1. Co się zmieni, jeśli wyłączysz bUsePawnControlRotation na kamerze i spring armie? Kiedy byłoby to potrzebne?
+Przy zmianie dla Sping Arm kamera przestaje reagować - w momencie kiedy jest ruch z WSAD dopiero wtedy coś się dzieje.
+Przy wyłączniu tylko dla Camera nie odczuwam różnicy.
+Może się to przydać w grach gdzie steruje się pojazdem i kamera ma być statyczna, coś typu Word of Tanks ale bez wież które się obracają.
+ 
+2. Co się stanie, jeśli nie zanegujesz osi Y myszy? Gdzie to się przydaje?
+Wtedy kiedy patrzy się do góry mysz będzie szła w dół.
+Może się to przydać w grach gdzie jest sterowanie samolotem. 
